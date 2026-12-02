@@ -2,8 +2,8 @@
 const USE_BACKEND = true;
 
 // Endpoint /chat na vašem nasazeném serveru na Renderu
-const BACKEND_URL = "https://webs-cg0e.onrender.com/chat";
-const STUDENT_ID = "Pospisil_Vit_4IT";
+const BACKEND_URL = "https://matyasmizera-github-io.onrender.com";
+const STUDENT_ID = "Mizera_Matyas_4IT";
 
 const form = document.getElementById("question-form");
 const textarea = document.getElementById("question");
